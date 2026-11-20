@@ -23,6 +23,7 @@ Chaque TP a son propre dossier, avec son propre README (explications et captures
 | TP 4 | Sockets en mode non-connecté UDP : service de chat | [`TP4-DAR2026`](TP4-DAR2026/) | [Voir le README du TP 4](TP4-DAR2026/README.md) |
 | TP 5 | Invocation des méthodes sur des objets distants avec Java RMI | [`TP5`](TP5/) | [Voir le README du TP 5](TP5/README.md) |
 | TP 6 | Communications client-serveur avec CORBA | [`TP6`](TP6/) | [Voir le README du TP 6](TP6/README.md) |
+| TP 7 | Système distribué asynchrone : JMS avec ActiveMQ | [`TP7`](TP7/) | [Voir le README du TP 7](TP7/README.md) |
 
 <details>
 <summary><b>Structure du dépôt</b></summary>
@@ -37,9 +38,11 @@ MohamedYakoubi_LSI3_DevAppReparties_TP
 ├── TP5/                           (TP 5 : RMI et JNDI)
 │   ├── RMIConversion_Server/  RMIConversion_Client/
 │   └── RMIBanque_Server/      RMIBanque_Client/
-└── TP6/                           (TP 6 : CORBA)
-    ├── TP6_CorbaBanque_Server/
-    └── TP6_CorbaBanque_Client/
+├── TP6/                           (TP 6 : CORBA)
+│   ├── TP6_CorbaBanque_Server/
+│   └── TP6_CorbaBanque_Client/
+└── TP7/                           (TP 7 : JMS avec ActiveMQ)
+    └── TP7_JMS/
 ```
 
 Chaque dossier de TP contient son `README.md`, ses captures d'écran (`screenshots/`) et son code (`src/`).
